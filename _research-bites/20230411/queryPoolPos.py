@@ -238,6 +238,7 @@ if __name__ == "__main__":
         cc+=1
 #%%
 pm=[]
+
 for p in pool_data:
     
     pos=p['positions'].groupby(by='owner')['totalLiq'].sum()
@@ -248,7 +249,5 @@ for p in pool_data:
     print('  {}, {}M'.format(p['name'], round(pos.max()/1e6,2)))
 
 aux=pd.DataFrame(pm)
-
-
 
     
